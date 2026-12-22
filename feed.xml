@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>LIS: Legume Information System</title>
+    <description>A collaborative, community resource to facilitate crop improvement by integrating genetic, genomic, and trait data across legume species.</description>
+    <link>/</link>
+    <atom:link href="/feed.xml" rel="self" type="application/rss+xml" />
+    
+      <item>
+        <title>ICLGG2026</title>
+        <description>&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;When:&lt;/strong&gt; December 13 - 17, 2026&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Where:&lt;/strong&gt; Hilton Orlanda, Orlando, Florida&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://pwd.aa.ufl.edu/iclgg/&quot; target=&quot;_blank&quot;&gt;Agenda&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://data.soybase.org/annex/Glycine/max/meetings/international_conference_legume_genetics_genomics/ICLGG2026.pdf&quot; target=&quot;_blank&quot;&gt;Flyer&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+        <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+        <link>/events/jekyll/pixyll/2026/12/13/ICLGG-2026.html</link>
+        <guid isPermaLink="true">/events/jekyll/pixyll/2026/12/13/ICLGG-2026.html</guid>
+      </item>
+    
+      <item>
+        <title>Gene Function Search Tool</title>
+        <description>&lt;p&gt;A new tool for searching gene functions curated from scientific publications is &lt;a href=&quot;/tools/search/gene_function.html&quot;&gt;here&lt;/a&gt;. Curators from the legumeinfo team have been distilling evidence for gene functions from the literature into structured reports as represented by &lt;a href=&quot;https://data.legumeinfo.org/Glycine/max/gene_functions/&quot;&gt;this example&lt;/a&gt; for soybean. Ten species across eight genera currently have some representation, with the majority in &lt;em&gt;G. max&lt;/em&gt; and &lt;em&gt;M. truncatula&lt;/em&gt;. In addition to the full curation of gene function, gene symbols associated with gene models (currently limited to soybean) have been incorporated into the mines, allowing more convenient search. We hope to update the data available for these purposes on an ongoing basis. As always, if you have suggestions for content additions or improved functionality please &lt;a href=&quot;mailto:lis@ncgr.org&quot;&gt;contact us&lt;/a&gt;.&lt;/p&gt;
+</description>
+        <pubDate>Thu, 30 Jul 2026 00:00:00 +0000</pubDate>
+        <link>/news/general/2026/07/30/genefunction.html</link>
+        <guid isPermaLink="true">/news/general/2026/07/30/genefunction.html</guid>
+      </item>
+    
+      <item>
+        <title>ILS5</title>
+        <description>&lt;h1 class=&quot;uk-heading-divider&quot;&gt;&lt;/h1&gt;
+&lt;ul class=&quot;uk-list&quot;&gt;
+    &lt;li&gt;&lt;a href=&quot;https://www.legumesociety.org/&quot; target=&quot;_blank&quot;&gt;Conference website&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;Location: Valamar Lacroma Hotel, Dubrovnik, Croatia&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+        <pubDate>Mon, 08 Jun 2026 00:00:00 +0000</pubDate>
+        <link>/events/2026/06/08/ILS5.html</link>
+        <guid isPermaLink="true">/events/2026/06/08/ILS5.html</guid>
+      </item>
+    
+      <item>
+        <title>IFLRC-APC</title>
+        <description>&lt;h1 class=&quot;uk-heading-divider&quot;&gt;&lt;/h1&gt;
+&lt;ul class=&quot;uk-list&quot;&gt;
+    &lt;li&gt;&lt;a href=&quot;https://www.iflrc-apc2025.com&quot; target=&quot;_blank&quot;&gt;Conference website&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;Location: Perth, Australia&lt;/li&gt;
+&lt;/ul&gt;
+
+</description>
+        <pubDate>Mon, 15 Sep 2025 00:00:00 +0000</pubDate>
+        <link>/events/2025/09/15/IFLRC-APC.html</link>
+        <guid isPermaLink="true">/events/2025/09/15/IFLRC-APC.html</guid>
+      </item>
+    
+      <item>
+        <title>Plant Biology 2025</title>
+        <description>&lt;h1 class=&quot;uk-heading-divider&quot;&gt;&lt;/h1&gt;
+&lt;ul class=&quot;uk-list&quot;&gt;
+    &lt;li&gt;&lt;a href=&quot;https://plantbiology.aspb.org/&quot; target=&quot;_blank&quot;&gt;Conference website&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;Location: Milwaukee, WI&lt;/li&gt;
+    &lt;li&gt;&lt;a href=&quot;https://plantbiology.aspb.org/buddy-program/&quot; target=&quot;_blank&quot;&gt;Bud&apos;dy Program&lt;/a&gt; is designed to create opportunities for attendees to connect and expand their professional networks.   
+    &lt;li&gt;Plant Biology offers &lt;a href=&quot;https://plantbiology.aspb.org/childcare/&quot; target=&quot;_blank&quot;&gt;On-Site Childcare Services&lt;/a&gt;&lt;/li&gt;
+&amp;lt;/ul&amp;gt;
+&lt;/li&gt;&lt;/ul&gt;
+</description>
+        <pubDate>Sat, 26 Jul 2025 00:00:00 +0000</pubDate>
+        <link>/events/2025/07/26/ASPB.html</link>
+        <guid isPermaLink="true">/events/2025/07/26/ASPB.html</guid>
+      </item>
+    
+      <item>
+        <title>Soy2025</title>
+        <description>&lt;h1 class=&quot;uk-heading-divider&quot;&gt;&lt;/h1&gt;
+&lt;ul class=&quot;uk-list&quot;&gt;
+    &lt;li&gt;&lt;a href=&quot;https://conferences.union.wisc.edu/soy2025/&quot; target=&quot;_blank&quot;&gt;Conference website&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;Location: Madison, WI&lt;/li&gt;
+     &lt;li&gt;Affordable &lt;a href=&quot;https://uwmadison.eventsair.com/soy-2025/registration/Site/Register&quot; target=&quot;_blank&quot;&gt;registration and lodging&lt;/a&gt; for students and researchers.&lt;/li&gt;
+&lt;/ul&gt;
+
+</description>
+        <pubDate>Wed, 23 Jul 2025 00:00:00 +0000</pubDate>
+        <link>/events/2025/07/23/Soy2025.html</link>
+        <guid isPermaLink="true">/events/2025/07/23/Soy2025.html</guid>
+      </item>
+    
+      <item>
+        <title>AGBT-Ag 2025</title>
+        <description>&lt;h1 class=&quot;uk-heading-divider&quot;&gt;&lt;/h1&gt;
+&lt;ul class=&quot;uk-list&quot;&gt;
+    &lt;li&gt;Location: Orlando, FL&lt;/li&gt;
+    &lt;li&gt;&lt;a href=&quot;https://www.agbt.org/home/home/agricultural-meeting-overview/&quot; target=&quot;_blank&quot;&gt;Meeting website&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+        <pubDate>Mon, 31 Mar 2025 00:00:00 +0000</pubDate>
+        <link>/events/2025/03/31/AGBT-Ag-2025.html</link>
+        <guid isPermaLink="true">/events/2025/03/31/AGBT-Ag-2025.html</guid>
+      </item>
+    
+      <item>
+        <title>Pangene Lookup Tool</title>
+        <description>&lt;p&gt;A new tool for finding corresponding genes within genera based on the concept of pangene sets is available &lt;a href=&quot;/tools/search/pangene.html&quot;&gt;here&lt;/a&gt;. Lists of up to 100 input genes can be mapped to the corresponding genes in targeted annotations from other species within the genera, and tables of correspondences can be downloaded in tabular form. Pangene sets derived with the tool &lt;a href=&quot;https://academic.oup.com/bioinformatics/article/40/9/btae526/7740678&quot;&gt;Pandagma&lt;/a&gt;, are available for genera with numerous sequenced genomes available, initially &lt;a href=&quot;https://data.legumeinfo.org/Arachis/GENUS/pangenes/&quot;&gt;Arachis&lt;/a&gt;, &lt;a href=&quot;https://data.legumeinfo.org/Cicer/GENUS/pangenes/&quot;&gt;Cicer&lt;/a&gt;, &lt;a href=&quot;https://data.legumeinfo.org/Glycine/GENUS/pangenes/&quot;&gt;Glycine&lt;/a&gt;, &lt;a href=&quot;https://data.legumeinfo.org/Medicago/GENUS/pangenes/&quot;&gt;Medicago&lt;/a&gt;, &lt;a href=&quot;https://data.legumeinfo.org/Phaseolus/GENUS/pangenes/&quot;&gt;Phaseolus&lt;/a&gt;, &lt;a href=&quot;https://data.legumeinfo.org/Vigna/GENUS/pangenes/&quot;&gt;Vigna&lt;/a&gt;. The lookup tool can also be used to find correspondences between genes from different versions of the same genome. Please give it a try and let us know what you think!&lt;/p&gt;
+</description>
+        <pubDate>Mon, 28 Oct 2024 00:00:00 +0000</pubDate>
+        <link>/news/general/2024/10/28/pangene-lookup.html</link>
+        <guid isPermaLink="true">/news/general/2024/10/28/pangene-lookup.html</guid>
+      </item>
+    
+      <item>
+        <title>Data updates</title>
+        <description>&lt;p&gt;Several new genomes and annotations have been made available in LIS:&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;reference quality Trifolium pratense and Vicia villosa genomes from the group at USDA Dairy Forage &lt;a href=&quot;https://www.ars.usda.gov/midwest-area/madison-wi/us-dairy-forage-research-center/cell-wall-biology-and-utilization-research/&quot;&gt;Cell Wall Biology and Utilization Research&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;haplotype-resolved genomes for Chamaecrista fasciculata and Cercis canadensis from JGI’s &lt;a href=&quot;https://phytozome-next.jgi.doe.gov/&quot;&gt;Phytozome&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;We have also included single-cell experiments from recent publications from the &lt;a href=&quot;https://bondlsc.missouri.edu/person/marc-libault/&quot;&gt;Libault lab&lt;/a&gt;, for &lt;a href=&quot;https://shinycell.legumeinfo.org/medtr.A17.gnm5.ann1_6.expr.Cervantes-Perez_Thibivilliers_2022/?gene1=MtRPG&quot;&gt;Medicago truncatula&lt;/a&gt; and &lt;a href=&quot;https://shinycell.legumeinfo.org/glyma.expr.Cervantes-Perez_Zogli_2024/?gene1=Glyma.18G180800&amp;amp;gene2=Glyma.10G001000&amp;amp;tab=gene-coexpression&quot;&gt;Glycine max&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;In addition, several bulk RNA-seq experiments have been added, e.g. soybean data from &lt;a href=&quot;https://plantgeneatlas.jgi.doe.gov/&quot;&gt;JGI Plant Gene Atlas&lt;/a&gt; analyzed against the latest &lt;a href=&quot;https://mines.legumeinfo.org/legumemine/expressionsource:Wm82.gnm6.ann1.expr.Wm82.Sreedasyam_Plott_2023&quot;&gt;Wm82.gnm6.ann1 reference&lt;/a&gt; and appearing in &lt;a href=&quot;https://mines.legumeinfo.org/legumemine/gene:glyma.Wm82.gnm6.ann1.Glyma.18G180800&quot;&gt;gene report pages in LegumeMine&lt;/a&gt;.&lt;/p&gt;
+
+</description>
+        <pubDate>Mon, 30 Sep 2024 00:00:00 +0000</pubDate>
+        <link>/news/general/2024/09/30/data-update.html</link>
+        <guid isPermaLink="true">/news/general/2024/09/30/data-update.html</guid>
+      </item>
+    
+      <item>
+        <title>ICLGG(2024) Brisbane/Meanjin, AUSTRALIA</title>
+        <description>&lt;p&gt;&lt;a href=&quot;https://www.iclgg2024.org/program/&quot; target=&quot;_blank&quot;&gt;ICLGG(2024), Brisbane/Meanjin, AUSTRALIA&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;11th International Conference on Legume Genetics and Genomics (ICLGG)&lt;br /&gt;
+30 September - 3 October 2024&lt;br /&gt;
+Brisbane Convention &amp;amp; Exhibition Centre&lt;/p&gt;
+
+</description>
+        <pubDate>Mon, 30 Sep 2024 00:00:00 +0000</pubDate>
+        <link>/events/jekyll/pixyll/2024/09/30/ICLGG-2024.html</link>
+        <guid isPermaLink="true">/events/jekyll/pixyll/2024/09/30/ICLGG-2024.html</guid>
+      </item>
+    
+  </channel>
+</rss>
