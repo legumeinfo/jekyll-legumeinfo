@@ -1179,7 +1179,44 @@
 
 <div class="tm-main uk-section uk-section-default">
   <div class="uk-container uk-container-expand">
-    <!-- the custom pangene lookup element -->
+    <button class="uk-button uk-button-primary uk-button-small uk-margin-small-bottom" type="button" uk-toggle="target: #pangene-search-tool; animation: uk-animation-fade; cls: uk-hidden" onclick="rotateTriangle(this)" value="triangle-icon-method"><div class="uk-flex">About this tool<span id="triangle-icon-method" uk-icon="icon:triangle-right" class="toggle-top-margin"></span></div></button>
+<div id="pangene-search-tool" class="uk-margin-small uk-hidden">
+  <p>
+    The set of allelic genes found in multiple individuals in a species or closely related species may be called a "pangene set," 
+    with the gene models that correspond by homology and position being called a pangene. The pangene set calculated 
+    for genera at LIS with a sufficient number of annotated accessions can be used to find corresponding genes across assemblies and annotations.
+    See more information about the usage and methods here:
+  </p>
+
+  <p>
+    If you have one or several (fewer than 100) genes to look up, use the Pangene Lookup tool below. 
+    This page accepts a list of genes (separated by spaces or line returns).
+  </p>
+  
+  <p>If you have hundreds or thousands of genes to look up, you can download a correspondence table from the datastore,
+     for example, a correspondence table for all pangene accessions in <i>Glycine</i> is in the "*.table.tsv.gz" file at
+       the <a href="https://data.soybase.org/Glycine/GENUS/pangenes/Glycine.pan6.RLVN/">Glycine/GENUS/pangenes/Glycine.pan6.RLVN</a> directory.
+  </p>
+  
+  <p>The <a href="https://github.com/legumeinfo/pandagma">Pandagma</a> software package (Cannon, Lee, Weeks, Berendzen) was used to identify pangene and gene family sets. 
+     The main steps in Pandagma's pangene process are:</p>
+  <ul>
+    <li> Make pairwise homology comparisons between each annotation set;</li>
+    <li> Filter by provided percent identity and coverage parameters;</li>
+    <li> Identify synteny blocks among all annotation sets;</li>
+    <li> Cluster genes in synteny blocks;</li>
+    <li> Add back remaining genes based on homology, constraining by chromosome (e.g., chr1 genes to chr1 clusters)</li>
+    <li> Add "extra" annotation sets (those with more fragmentary assemblies or questionable annotation quality) to clusters identified above.</li>
+  </ul>  
+    
+  <p>If you have extensive programmatic work and need to translate among arbitrary accessions, 
+    the <a href="https://github.com/legumeinfo/pandagma/blob/main/bin/gene_translate.pl">gene_translate.pl</a> 
+    utility in pandagma may be helpful.
+  </p>
+</div>
+<br>
+
+<!-- the custom pangene lookup element -->
 <lis-pangene-lookup-element id="pangene-lookup" genesExample="glyma.Lee.gnm2.ann1.Gm_00017 glyma.Lee.gnm2.ann1.Gm_00018 glyma.Lee.gnm2.ann1.Gm_00025 glyma.Lee.gnm2.ann1.Gm_00043 glyma.Lee.gnm2.ann1.Gm_00049 glyma.Lee.gnm2.ann1.Gm_00205"></lis-pangene-lookup-element>
 <lis-modal-element modalId="modal">
   <lis-linkout-element id="linkouts"></lis-linkout-element>

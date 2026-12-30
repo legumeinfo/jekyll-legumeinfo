@@ -7,6 +7,34 @@
     <atom:link href="/feed.xml" rel="self" type="application/rss+xml" />
     
       <item>
+        <title>Data and documentation</title>
+        <description>&lt;p&gt;In the last six months of 2026, we have added genome and annotation collections for these species:&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;4 Arachis/hypogaea&lt;/li&gt;
+  &lt;li&gt;1 Arachis/ipaensis&lt;/li&gt;
+  &lt;li&gt;1 Cajanus/cajan&lt;/li&gt;
+  &lt;li&gt;1 Lathyrus/sativus&lt;/li&gt;
+  &lt;li&gt;1 Lupinus/cosentinii&lt;/li&gt;
+  &lt;li&gt;1 Lupinus/digitatus&lt;/li&gt;
+  &lt;li&gt;1 Lupinus/luteus&lt;/li&gt;
+  &lt;li&gt;1 Lupinus/mutabilis&lt;/li&gt;
+  &lt;li&gt;1 Pisum/sativum&lt;/li&gt;
+  &lt;li&gt;11 Vigna/radiata&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;See these in the datastore, e.g. at &lt;a href=&quot;https://data.legumeinfo.org/Arachis/&quot;&gt;https://data.legumeinfo.org/Arachis&lt;/a&gt;. These are partly integrated into search and analysis tools at LIS. We anticipate completing the integration in Q1 2027.&lt;/p&gt;
+
+&lt;p&gt;We have also added information about many more genes to the &lt;a href=&quot;/tools/search/gene_function.html&quot;&gt;Gene Function Search&lt;/a&gt; collection, now with more than 400 genes with experimentally established phenotypes, across 12 legume species.&lt;/p&gt;
+
+&lt;p&gt;We have also added more information about usage and methods (at the “ABOUT THIS TOOL” buttons) for several search tools: for &lt;a href=&quot;/tools/search/gene.html&quot;&gt;Gene Search&lt;/a&gt;, &lt;a href=&quot;/tools/search/pangene.html&quot;&gt;Pangene Lookup&lt;/a&gt;, and &lt;a href=&quot;/tools/search/gene_function.html&quot;&gt;Gene Function Search&lt;/a&gt;.
+A new tool for searching gene functions curated from scientific publications is &lt;a href=&quot;/tools/search/gene_function.html&quot;&gt;here&lt;/a&gt;. Curators from the legumeinfo team have been distilling evidence for gene functions from the literature into structured reports as represented by &lt;a href=&quot;https://data.legumeinfo.org/Glycine/max/gene_functions/&quot;&gt;this example&lt;/a&gt; for soybean. As always, if you have suggestions for content additions or improved functionality please &lt;a href=&quot;mailto:lis@ncgr.org&quot;&gt;contact us&lt;/a&gt;.&lt;/p&gt;
+</description>
+        <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+        <link>/news/general/2026/12/29/data-and-documentation.html</link>
+        <guid isPermaLink="true">/news/general/2026/12/29/data-and-documentation.html</guid>
+      </item>
+    
+      <item>
         <title>ICLGG2026</title>
         <description>&lt;ul&gt;
   &lt;li&gt;&lt;strong&gt;When:&lt;/strong&gt; December 13 - 17, 2026&lt;/li&gt;
@@ -125,20 +153,6 @@
         <pubDate>Mon, 30 Sep 2024 00:00:00 +0000</pubDate>
         <link>/news/general/2024/09/30/data-update.html</link>
         <guid isPermaLink="true">/news/general/2024/09/30/data-update.html</guid>
-      </item>
-    
-      <item>
-        <title>ICLGG(2024) Brisbane/Meanjin, AUSTRALIA</title>
-        <description>&lt;p&gt;&lt;a href=&quot;https://www.iclgg2024.org/program/&quot; target=&quot;_blank&quot;&gt;ICLGG(2024), Brisbane/Meanjin, AUSTRALIA&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;11th International Conference on Legume Genetics and Genomics (ICLGG)&lt;br /&gt;
-30 September - 3 October 2024&lt;br /&gt;
-Brisbane Convention &amp;amp; Exhibition Centre&lt;/p&gt;
-
-</description>
-        <pubDate>Mon, 30 Sep 2024 00:00:00 +0000</pubDate>
-        <link>/events/jekyll/pixyll/2024/09/30/ICLGG-2024.html</link>
-        <guid isPermaLink="true">/events/jekyll/pixyll/2024/09/30/ICLGG-2024.html</guid>
       </item>
     
   </channel>
