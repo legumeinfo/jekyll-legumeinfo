@@ -4,6 +4,28 @@ title: Gene Search
 web_components: true
 ---
 
+<button class="uk-button uk-button-primary uk-button-small uk-margin-small-bottom" type="button" uk-toggle="target: #gene-search-tool; animation: uk-animation-fade; cls: uk-hidden" onclick="rotateTriangle(this)" value="triangle-icon-method"><div class="uk-flex">About this tool<span id="triangle-icon-method" uk-icon="icon:triangle-right" class="toggle-top-margin"></span></div></button>
+<div id="gene-search-tool" class="uk-margin-small uk-hidden">
+
+  <p>
+    The Gene Search tool is a way to access sets of genes matching the provided filter conditions; and from those genes, to access associated resources: InterMine gene pages, gene phylogenies, synteny views (Genome Context Viewer), JBrowse, and pangene collections.
+  </p>
+  <p> 
+    The genes returned by this search reflect the annotation collections available at the LIS datastore. There are many more annotation collections for some species than others; this is a reflection of research investments in the various species.
+  </p>
+  <p>
+    For the Identifier field, you may enter either an ID as assigned by the annotation project (e.g. "Glyma.19G072100") or the ID with all prefix information as assigned within LIS. The prefixing scheme uses five letters to indicate the genus and species ("glyma" for <i>Glycine max</i>), then strain ("Wm82" for Williams 82), then genome assembly version ("gnm6"), then annotation version ("ann1").
+  </p>
+  <p>
+    The "Description" field filters on text from the definition line in the gene annotations. This text comes from the respective "gene_models_main.gff3" file in the datastore. Annotation collections for soybean, for example, are at <a href="https://data.legumeinfo.org/Glycine/max/annotations/">https://data.legumeinfo.org/Glycine/max/annotations/</a>.
+  </p>
+  <p>
+    The "Gene Family ID" filters on gene family identifiers. There are two currently available sets of legume gene families: the "legfed_v1" set, calculated in 2018, with "license-plate" identifiers like L_HZ6G4Z; and a newer set, Legume.fam3, calculated in 2024, with numeric identifiers like Legume.fam3.09145. In general, the newer families should be more accurate and have better species representation.
+  </p>
+
+</div>
+<br>
+
 <!-- the custom gene search element -->
 <lis-gene-search-element id="gene-search" identifierExample="Phvul.005G168200" descriptionExample="protein disulfide isomerase-like protein" familyExample="L_HZ6G4Z"></lis-gene-search-element>
 <lis-modal-element modalId="modal">

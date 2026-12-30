@@ -3,6 +3,32 @@ layout: full-width
 title: Gene Function Search
 web_components: true
 ---
+
+<button class="uk-button uk-button-primary uk-button-small uk-margin-small-bottom" type="button" uk-toggle="target: #gene-function-search-tool; animation: uk-animation-fade; cls: uk-hidden" onclick="rotateTriangle(this)" value="triangle-icon-method"><div class="uk-flex">About this tool<span id="triangle-icon-method" uk-icon="icon:triangle-right" class="toggle-top-margin"></span></div></button>
+<div id="gene-function-search-tool" class="uk-margin-small uk-hidden">
+
+  <p>
+    The Gene Function Search tool accesses curated information about gene functions, drawn from the scientific literature. All genes accessed from this search tool are associated with experimental evidence from one or more papers, establishing gene function through standard methods in plant biology. Because this information depends on human curation as well as laboratory experimentation, it is selective and incomplete.
+  </p>
+  <p>
+    Some species such as <i>Glycine max</i> and <i>Medicago truncatula</i> are much more extensively represented than others, due to both experimental and curation work. Absence of information about function is not an indication of lack of function. To look for orthologs with potentially similar gene functions, do a search with your desired filter criteria, then click on the "Gene model full name". From there, look, for example, at the gene family phylogram or the Genome Context Viewer for synteny information.
+  </p>
+  <p>
+    Gene function is curated from the scientific literature to capture a minimal set of essential information about the gene, function, and publication. Each curated gene is associated with one primary publication and, optionally, other supporting publications. See the specification for the curated data <a href="https://github.com/legumeinfo/gene-function-registry#content-of-the-gensptraitsyml-file">here</a>.
+  </p>
+  <p>
+    See the underlying curated data at any of the datastore gene_functions collections, e.g. for soybean: <a href="https://data.legumeinfo.org/Glycine/max/gene_functions/">https://data.legumeinfo.org/Glycine/max/gene_functions</a>. 
+  </p>
+  <p>
+    Please <a href="mailto:lis@ncgr.org">contact us</a> via email if you would like to contribute to the curation effort or if you have gene functions to recommend for curation, or if you have questions about the data or its uses. Because this is a human curated resource, letting us know or submitting published articles to us is the surest way to get gene function research into the registry.
+  </p>
+
+</div>
+<br>
+
+
+
+
 <!-- the custom gene search element -->
 <lis-gene-function-search-element id="gene-function-search" geneIdentifierExample="MtNIN, Medtr5g099060, Nodule Inception" traitsExample="nodule, senescence, protein" publicationExample="10.3390/ijms17081197, 33228084" authorExample="Libault"></lis-gene-function-search-element>
 <lis-modal-element modalId="modal">
